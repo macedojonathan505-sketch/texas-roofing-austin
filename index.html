@@ -1,66 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Texas Roofing Austin</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lifetime Quality Roofing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <style>
-    body { margin:0; font-family:Arial; }
-    .hero { background:#000; color:#fff; padding:80px 20px; text-align:center; }
-    .hero h1 { font-size:42px; }
-    .btn { padding:14px 28px; background:#fff; color:#000; border:none; cursor:pointer; font-size:18px; }
-    .section { padding:60px 20px; max-width:1000px; margin:auto; }
-    .card { border:1px solid #ddd; padding:20px; border-radius:10px; margin-bottom:20px; }
-    .dark { background:#111; color:#fff; text-align:center; }
+    body { margin:0; font-family: 'Inter', sans-serif; color:#111; }
+    h1,h2,h3 { margin:0 0 10px; }
+    p { line-height:1.6; }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+      padding:120px 20px;
+      text-align:center;
+    }
+
+    .hero h1 { font-size:52px; font-weight:700; }
+    .hero p { font-size:20px; margin:20px 0; }
+
+    .btn {
+      padding:14px 28px;
+      border:none;
+      cursor:pointer;
+      font-size:16px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn-primary {
+      background:#facc15;
+      color:#000;
+      font-weight:600;
+    }
+
+    .btn-primary:hover { opacity:0.85; }
+
+    .section { padding:80px 20px; max-width:1100px; margin:auto; }
+
+    .grid { display:grid; gap:20px; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); }
+
+    .card {
+      border-radius:14px;
+      padding:25px;
+      background:#fff;
+      box-shadow:0 10px 25px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover { transform:translateY(-5px); }
+
+    .dark {
+      background:#0f172a;
+      color:#fff;
+      text-align:center;
+      border-radius:12px;
+    }
+
+    .trust {
+      text-align:center;
+      margin-top:20px;
+      font-size:14px;
+      opacity:0.9;
+    }
+
+    .gallery img {
+      width:100%;
+      border-radius:12px;
+      height:220px;
+      object-fit:cover;
+    }
+
+    input {
+      width:100%;
+      padding:12px;
+      margin-bottom:10px;
+      border-radius:8px;
+      border:1px solid #ddd;
+    }
+
+    footer {
+      background:#000;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
   </style>
 </head>
-
 <body>
 
-<section class="hero">
-  <h1>Get Your Roof Replaced Fast — Insurance Approved</h1>
-  <p>Austin’s Trusted Roofing Experts – 24/7 Emergency Service</p>
-  <button onclick="window.location.href='tel:15127736066'" class="btn">
-    Call Now for Free Inspection
-  </button>
-  <p>⭐ 5-Star Rated | Free Inspections | Same-Day Response</p>
-</section>
+  <section class="hero">
+    <h1>Austin’s #1 Roofing Company</h1>
+    <p>Fast, Reliable, Insurance-Approved Roofing Experts</p>
+    <button onclick="window.location.href='tel:15129567663'" class="btn btn-primary">
+      Call Now for Free Inspection
+    </button>
+    <div class="trust">⭐ 4.7 Rating | 98 Reviews | 24/7 Service</div>
+  </section>
 
-<section class="section">
-  <h2>Why Homeowners Choose Us</h2>
-  <ul>
-    <li>✔ Insurance Claim Experts</li>
-    <li>✔ Fast 1–2 Day Installations</li>
-    <li>✔ Storm Damage Specialists</li>
-    <li>✔ Local Austin Company</li>
-  </ul>
-</section>
+  <section class="section">
+    <h2>About Lifetime Quality Roofing</h2>
+    <p>
+      We provide premium roofing services across Austin, TX. Our team specializes in fast installations, storm damage repair, and insurance claim assistance — all backed by years of experience and top-tier craftsmanship.
+    </p>
+  </section>
 
-<section class="section">
-  <h2>Our Services</h2>
-  <div class="card">Roof Repair</div>
-  <div class="card">Roof Replacement</div>
-  <div class="card">Storm Damage Restoration</div>
-</section>
+  <section class="section grid grid-3">
+    <div class="card"><h3>Roof Inspections</h3><p>Free, detailed inspections to identify issues before they become costly.</p></div>
+    <div class="card"><h3>Roof Replacement</h3><p>High-quality full roof replacements completed in 1–2 days.</p></div>
+    <div class="card"><h3>Storm Damage Repair</h3><p>We handle insurance claims and restore your roof quickly.</p></div>
+  </section>
 
-<section class="section">
-  <h2>Real Customer Results</h2>
-  <div class="card">
-    "They handled everything with insurance and completed the job fast. Highly recommend!"
-  </div>
-</section>
+  <section class="section gallery grid grid-3">
+    <img src="https://images.unsplash.com/photo-1597000659454-4d96c61aefb0">
+    <img src="https://images.unsplash.com/photo-1581091215367-59ab6b9fbb61">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+  </section>
 
-<section class="section">
-  <h2>Get a Free Roof Inspection</h2>
-  <input placeholder="Name"><br><br>
-  <input placeholder="Phone"><br><br>
-  <button class="btn">Request Call</button>
-</section>
+  <section class="section">
+    <h2>Customer Review</h2>
+    <div class="card">
+      <p>
+        "Great company to work with. Everything went smoothly and quickly. My house and workshop were completed in less than two days. The crews were professional and careful. Highly recommend!"
+      </p>
+      <strong>- Biff Raines</strong>
+    </div>
+  </section>
 
-<section class="dark section">
-  <h2>Limited Availability This Month Due to Storm Damage</h2>
-  <p>Call now before schedule fills up</p>
-</section>
+  <section class="section">
+    <h2>Get a Free Inspection</h2>
+    <input placeholder="Your Name" />
+    <input placeholder="Phone Number" />
+    <button class="btn btn-primary">Request Call</button>
+  </section>
+
+  <section class="section dark">
+    <h2>Limited Availability Due to Storm Season</h2>
+    <p>Book your inspection now before schedule fills up</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Lifetime Quality Roofing</p>
+  </footer>
 
 </body>
 </html>
